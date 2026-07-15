@@ -1,0 +1,24 @@
+{
+  "name": "wechat-capture",
+  "version": "0.1.0",
+  "description": "企业微信消息实时捕获桌面应用",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.11.1",
+    "@tauri-apps/plugin-process": "^2.3.1",
+    "@tauri-apps/plugin-shell": "^2.3.5",
+    "vue": "^3.5.39"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.4",
+    "vue-tsc": "^3.3.7"
+  }
+}
